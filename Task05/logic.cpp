@@ -28,8 +28,6 @@ int get_local_max_number(int matrix[DEFAULT_SIZE][DEFAULT_SIZE], int n, int m, i
 
 string get_local_max(int matrix[DEFAULT_SIZE][DEFAULT_SIZE], int n, int m) {
 
-	
-
 	string result = "";
 
 	if (n <= 0 || m <= 0) {

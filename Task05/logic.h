@@ -1,8 +1,8 @@
 ﻿#include <iostream>
 #include <string>
 
-#define DEFAUL_SIZE 100
+#define DEFAULT_SIZE 100
 
 using namespace std;
 
-int sum_elements_of_columns_with_extreme_value(int matrix[DEFAUL_SIZE][DEFAUL_SIZE], int n
+int get_local_max_number(int matrix[DEFAULT_SIZE][DEFAULT_SIZE], int n, int m, int r, int c);
